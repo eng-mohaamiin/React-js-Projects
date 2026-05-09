@@ -1,0 +1,141 @@
+
+
+/*--------------------------- start input checkbox ------------------------------- */
+
+
+.checkbox {
+    width: 7px;
+    height: 7px;
+    border: 2px solid #00cd8e;
+    border-radius: 20%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    padding: 3px;
+    transition: 0.3s all;
+}
+
+.checkbox svg {
+    width: 20px;
+    height: 20px;
+}
+.check-input:checked + .checkbox {
+    background:   #646ff0;
+    border: 2px solid  #646ff0;
+}
+.check-input:checked + .checkbox svg path {
+    stroke-dasharray: 500;
+    stroke-dashoffset: 500;
+    stroke: #fff;
+    stroke-width: 3;
+    animation: check 4s forwards;
+}
+.checkbox::before {
+    content: "";
+    background: #26bfbf66;
+    position: absolute;
+    border-radius: 50%;
+    transform: scale(0);
+    display: block;
+    width: 60px;
+    height: 60px;
+    z-index: -1;
+}
+.check-input:checked + .checkbox::before {
+    animation: ripple 0.3s;
+}
+@keyframes check {
+    to {
+        stroke-dashoffset: 0;
+    }
+}
+@keyframes ripple {
+    to {
+        transform: scale(1);
+    }
+}
+
+
+
+.check-input {
+    display: none;
+}
+
+
+.check-input {
+    display: none;
+}
+
+.checkbox {
+    width: 25px;
+    height: 25px;
+    border: 2px solid  #646ff0;
+    border-radius: 20%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    padding: 3px;
+    transition: 0.3s all;
+    position: relative;
+}
+
+.checkbox svg {
+    width: 20px;
+    height: 20px;
+}
+
+.checkbox svg path {
+    stroke: #fff;
+    stroke-width: 3;
+    stroke-dasharray: 500;
+    stroke-dashoffset: 500;
+    transition: stroke-dashoffset 0.4s ease;
+}
+
+/* Marka la dhufto (checked), svg-ga ha soo muuqdo */
+.check-input:checked + .checkbox svg path {
+    stroke-dashoffset: 0;
+}
+
+/* Optional: ripple effect */
+.checkbox::before {
+    content: "";
+    background: #26bfbf66;
+    position: absolute;
+    border-radius: 50%;
+    transform: scale(0);
+    display: block;
+    width: 40px;
+    height: 40px;
+    z-index: -1;
+}
+
+.check-input:checked + .checkbox::before {
+    animation: ripple 0.3s;
+}
+
+@keyframes ripple {
+    to {
+        transform: scale(1);
+    }
+}
+
+
+
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid transparent;
+  border-top: 4px solid #002840;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+

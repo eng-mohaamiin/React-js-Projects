@@ -1,0 +1,36 @@
+// context waa availibility data weeye 
+// reducerkana waa wax kabadalida data 
+
+// // reducer --------//
+// reducerka wuxuu qaataa stateka iyo actions 
+// state waa datada aad managegareyneysi 
+// action shaqada laga qawanaayo waa maxay
+
+//type waa nooca shaqada la qawanayao for example delete or update
+
+//payload hadii aad delete dhahdo yaa la deletegareynayaa data sheeg
+
+
+/*
+
+reducer is a javascription function takes two arguments 
+1: preveState = Old Data
+2: action = what we want to do for example we want to delete the post  or add newPost
+
+//action has a properties of type and payload
+
+1: Type is the type of the action that we want to do 
+2: payload is the data that we want to add or change for example 
+when we want to add new post we will pass data of the new post as payload
+
+
+
+*/
+
+
+
+// usereducer wuxuu qaataa  actionka aad soo sameysay ama functionka iyo initial arguments
+//  micnaha stateka muxuu ka bilawanaa tusaale ahaan products 
+// kadib wuxuu soo celinaa state iyo dispatch lawadooda as array ayaa loogu qaadaa 
+//state waa datada
+//dispatch waa functionka shaqadda qawan lahaa 

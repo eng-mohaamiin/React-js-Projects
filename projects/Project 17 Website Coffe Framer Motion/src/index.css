@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* @layer base{
+
+} */
+
+
+/* componnets waxay kuu saa cideysaa inaa tailiwnd classes aa meeshaan ku isticmaasho  */
+
+
+@layer components {
+  .header {
+    background-image: linear-gradient(to right, #272c35, #212222);
+  }
+  /* .circle {
+    border: 20px linear-gradient(to right, #272c35, #212222);
+  } */
+   
+}
+
+.image-coffe{
+    filter: drop-shadow(20px 30px 50px black);
+}
+

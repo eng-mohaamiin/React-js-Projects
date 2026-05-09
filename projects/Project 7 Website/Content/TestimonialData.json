@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "name" : "Ahmed Jakuula",
+        "title" : "Frontend Developer",
+        "Quote" : "“Asc, Dhamaan arday Magacaygu waa Ahmed. Hirkaab Academy Waxaan ku soo biiray 7 bilood ka hor. Waxaan ka bartay Web Development gaar ahaan Frontend-ka HTML, CSS, Boostrap, Javascript, Tailwind CSS iyo React Js.”"
+
+    },
+     {
+        "id": 2,
+        "name" : "Hayaat Ibraahin",
+        "title" : "Frontend Developer / Graphic Designe",
+        "Quote" : "Asc, Dhamaan arday Magacaygu waa Ahmed. Hirkaab Academy Waxaan ku soo biiray 6 bilood ka hor. Waxaan ka bartay Web Development iyo Graphic Design gaar ahaan Frontend-ka HTML, CSS iyo Boostrap iyo Graphic Design software Adobe Illustrator."
+
+    },
+    {
+        "id": 3,
+        "name" : "Ahmed Aadan",
+        "title" : "Frontend Developer",
+        "Quote" : "“Asc, Dhamaan arday Magacaygu waa Ahmed. Hirkaab Academy Waxaan ku soo biiray 5 bilood ka hor. Waxaan ka bartay Web Development iyo Graphic Design gaar ahaan Frontend-ka HTML, CSS, Javascript.”"
+    }
+    
+]

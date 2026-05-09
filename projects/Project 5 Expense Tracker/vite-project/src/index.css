@@ -1,0 +1,15 @@
+*{
+  margin-bottom: 10px;
+}
+body{
+  font-family: sans-serif;}
+.container-expense{
+  background-color: lightblue;
+  padding: 40px;
+  width: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 100px auto;
+
+}

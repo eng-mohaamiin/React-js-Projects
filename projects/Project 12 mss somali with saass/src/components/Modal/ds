@@ -1,0 +1,57 @@
+<Modal
+					isOpen={isOpen}
+
+					onRequestClose={closeModal}
+					style={customStyles}
+					className={style.modal}
+					overlayClassName={style.overlay}>
+					<div className={style.modal_container}>
+						<div className={style.competitor_info}>
+							{/* photo */}
+							<div style={backgroundStyle}></div>
+							<div className={style.bio}>
+								<div className={style.divider}>
+									<label>Name</label>
+									<span>{`${currentCompetitor?.FirstName} ${currentCompetitor?.LastName}`}</span>
+								</div>
+								<div className={style.divider}>
+									<label>State</label>
+									<span>{currentCompetitor?.RepresentingState}</span>
+								</div>
+								<div className={style.divider}>
+									<label>Backround Stady</label>
+									<span>{currentCompetitor?.PersonalBackground}</span>
+								</div>
+								<div className={style.divider}>
+									<label>Employmentor School</label>
+									<span>{currentCompetitor?.EmploymentorSchool}</span>
+								</div>
+							</div>
+						</div>
+						<div className={style.vote_container}>
+							<div className={style.vote_count}>
+								<span>Purchase Votes</span>
+								<div className={style.vote_controls}>
+									<button >
+										<AiOutlineMinus className={style.icon} />
+									</button>
+
+									<span>10</span>
+									<button >
+										<AiOutlinePlus className={style.icon} />
+									</button>
+								</div>
+							</div>
+
+							<form >
+								<span>Pay with Evc , Sahal or Zaad</span>
+								<input
+									placeholder="enter your phone number start with"
+									type="number"
+									className={style.form_control}
+								/>
+								<button type="submit">Vote Now</button>
+							</form>
+						</div>
+					</div>
+				</Modal>

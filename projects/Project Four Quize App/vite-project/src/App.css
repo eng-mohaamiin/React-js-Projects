@@ -1,0 +1,138 @@
+:root {
+  --header: #8cb5d1;
+  --selectInput: #deebf4;
+  --numberscolor: #6d9ec6;
+  --color-Letter: #29343a;
+  --cirleColor: #898989;
+  --backgorund-next-btn: #ffa101;
+  --color-btn:  rgb(239, 237, 237);
+
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--header);
+    color: white;
+    padding: 15px;
+    font-family: sans-serif;
+    
+}
+.quiz-score{
+    font-family: sans-serif;
+    margin-top: 20px;
+    padding: 15px;
+}
+
+.quiz-score h4{
+    padding-bottom: 15px;
+}
+.quiz-score h6{
+    padding-top: 10px;
+}
+.container-inputs{
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    gap: 5px;
+    
+}
+.letter{
+  width: 37px;
+  height: 37px;
+  border: 2px solid var(--cirleColor); /* border buluug ah */
+  color: var(--color-Letter);             /* isla midabka xarafka */
+  border-radius: 50%;         /* si uu u noqdo circle */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: bold;
+  background-color: transparent; /* ma jiro background */
+  font-family: sans-serif;
+}
+
+.container-input input{
+    border: transparent;
+    outline: transparent;
+    background: transparent;
+    border: 1.1px  solid var(--cirleColor);
+    padding: 13px;
+    border-radius: 3px;
+    width: 300px;
+    /* background-color: var(--selectInput); */
+    /* border: transparent; */
+    cursor: pointer;
+    
+}
+.btn-submit{
+    background-color: var(--backgorund-next-btn);
+    color: var(--color-btn);
+    margin: 15px;
+    width: 345px;
+    cursor: pointer;
+    padding: 11px;
+    border-radius: 3px;
+    text-align: center;
+    font-family: sans-serif;
+    font-size: 14px;
+    border: transparent;
+}
+
+
+/* .container-inputs {
+  display: flex;
+  flex-direction: column; 
+  align-items: center;
+  padding: 15px;
+  gap: 5px;
+} */
+
+.container-inputs{
+    display: flex;
+    /* flex-direction: column;
+    align-items: flex-start; */
+}
+
+
+.container-input input.input-selected {
+  background-color: var(--selectInput) !important;
+  color: black;
+  border:transparent;
+
+  
+}
+
+#add{
+    background-color: var(--numberscolor);
+    border: transparent;
+    color: white;
+}
+
+.btn-submit {
+  background-color: var(--backgorund-next-btn);
+  color: var(--color-btn);
+  margin: 15px;
+  width: 345px;
+  cursor: pointer;
+  padding: 11px;
+  border-radius: 3px;
+  text-align: center;
+  font-family: sans-serif;
+  font-size: 14px;
+  border: none;
+}
+.btn-submit:disabled {
+  cursor: not-allowed;         /* 🛑 Cursor nooc "circle/cancel" ah */
+  background-color: #ffd080;
+  color: white;
+  pointer-events: none;
+}
+
+

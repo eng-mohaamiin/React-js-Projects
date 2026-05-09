@@ -1,0 +1,61 @@
+[
+    {
+        "title": "Beginner",
+        "description": "hel lives-ka Mentorshipka oo ka mid noqo arday Lives-ka soo gala.",
+        "price": "Free",
+        "priceDetails" : "*No registeration neede",
+        "features" : [
+            "Real-Time Monitoring",
+            "Access to Hirkaab Community",
+            "Schedule Appointments",
+            "2 days live Session per Week",
+            "Access Source Code",
+            "Download Resources",
+            "Get All Web Development Courses",
+            "Get Web Desing and Graphic Design Courses"
+            
+        ],
+        "buttonText": "Get Started",
+        "bgColor": "bg-light"
+    },
+
+
+    {
+        "title": "Premim",
+        "description": "Hel Web Development, Web Development Courses.",
+        "price": "$5",
+        "priceDetails" : "/month",
+        "features" : [
+            "Real-Time Monitoring",
+            "Access to Hirkaab Community",
+            "Schedule Appointments",
+            "2 days live Session per Week",
+            "Access Source Code",
+            "Download Resources",
+            "Get All Web Development Courses",
+            "Get Web Desing and Graphic Design Courses"
+            
+        ],
+        "buttonText": "Get Started",
+        "bgColor": "bg-dark"
+    },
+      {
+        "title": "Addvanced",
+        "description": "Hel Web Development, Web Development Courses. sidoo kale haddii aad dhamayso hel 2 xirfadood oo kale.",
+        "price": "$10",
+        "priceDetails" :"/month",
+        "features" : [
+            "Real-Time Monitoring",
+            "Access to Hirkaab Community",
+            "Schedule Appointments",
+            "2 days live Session per Week",
+            "Access Source Code",
+            "Download Resources",
+            "Get All Web Development Courses",
+            "Get Web Desing and Graphic Design Courses"
+            
+        ],
+        "buttonText": "Get Started",
+        "bgColor": "bg-light"
+    }
+]

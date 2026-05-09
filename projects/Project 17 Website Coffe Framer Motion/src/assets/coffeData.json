@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Black Coffee",
+    "des" : "lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+    "image": "https://coders-coffee.netlify.app/assets/coffee1-Cf01rm9W.png"
+  },
+  {
+    "id": 2,
+    "name": "Hot Coffee",
+    "des" : "lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+    "image": "https://coders-coffee.netlify.app/assets/coffee3-DipYPMyo.png"
+  },
+  {
+    "id": 3,
+    "name": "Cold Coffee",
+    "des" : "lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+    "image" : "https://coders-coffee.netlify.app/assets/coffee1-Cf01rm9W.png"
+  }
+]
